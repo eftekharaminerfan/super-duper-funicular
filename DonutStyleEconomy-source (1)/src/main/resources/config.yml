@@ -1,0 +1,47 @@
+# DonutStyleEconomy - English defaults
+money-shop:
+  golden_apple:
+    material: GOLDEN_APPLE
+    name: Golden Apple
+    amount: 1
+    price: 250
+    lore: ["&7A quick-buy item"]
+  obsidian:
+    material: OBSIDIAN
+    name: Obsidian
+    amount: 16
+    price: 20000
+    lore: ["&7Building block"]
+shard-shop:
+  netherite_helmet:
+    material: NETHERITE_HELMET
+    name: Netherite Helmet
+    amount: 1
+    price: 750
+    lore: ["&7Protection IV", "&7Respiration III", "&7Aqua Affinity", "&7Unbreaking III", "&7Mending"]
+  netherite_leggings:
+    material: NETHERITE_LEGGINGS
+    name: Netherite Leggings
+    amount: 1
+    price: 750
+    lore: ["&7Protection IV", "&7Swift Sneak III", "&7Unbreaking III", "&7Mending"]
+  netherite_sword:
+    material: NETHERITE_SWORD
+    name: Netherite Sword
+    amount: 1
+    price: 900
+    lore: ["&7Sharpness V", "&7Unbreaking III", "&7Mending"]
+sell-prices:
+  COBBLESTONE: 1.0
+  IRON_INGOT: 8.0
+  GOLD_INGOT: 12.0
+  DIAMOND: 50.0
+  EMERALD: 25.0
+rewards:
+  pvp-kill: 5
+  mining:
+    enabled: true
+    blocks: [DIAMOND_ORE, DEEPSLATE_DIAMOND_ORE, ANCIENT_DEBRIS]
+    chance-percent: 20
+    amount: 1
+    cooldown-seconds: 30

@@ -1,0 +1,17 @@
+name: DonutStyleEconomy
+version: 1.0.0
+main: com.erfan.donutstyle.DonutStyleEconomy
+api-version: '1.21'
+depend: [Vault]
+commands:
+  shop:
+    description: Open the money shop
+  sell:
+    description: Open the sell GUI
+  shardshop:
+    description: Open the Shard Shop
+  shards:
+    description: View or manage Shards
+permissions:
+  donutstyle.admin:
+    default: op
